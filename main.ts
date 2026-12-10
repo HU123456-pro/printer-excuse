@@ -2,7 +2,9 @@
 // Writes this entry's single excuse line to /output/entry.txt.
 //
 // The excuse: the printer is not broken — it feeds on panic, and a deadline
-// panic seasoned with three espressos is a delicacy.
+// panic seasoned with three espressos is a delicacy. Personifying the
+// printer as a picky gourmet makes the excuse unfalsifiable, which is the
+// whole point of a printer excuse that actually works.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
